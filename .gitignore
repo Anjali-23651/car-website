@@ -1,0 +1,12 @@
+# Raw source archives and reference assets (runtime site uses assets/ only)
+*.zip
+flow clip-frame/
+car image
+e1.png
+e2.png
+K1.png
+K2.png
+K3.png
+K4.png
+.DS_Store
+Thumbs.db
